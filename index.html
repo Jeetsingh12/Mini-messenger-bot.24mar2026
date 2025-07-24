@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>🔥 Ultimate Devil Bot Control Panel 🔥</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🔥 <span class="title">Ultimate Devil Bot Control Panel</span> 🔥</h1>
+
+    <div class="status offline">Status: Offline</div>
+
+    <div class="tabs">
+      <button class="tab active">Main</button>
+      <button class="tab">Abuse System</button>
+      <button class="tab">Settings</button>
+      <button class="tab">Commands</button>
+    </div>
+
+    <div class="panel">
+      <input type="file" id="cookieFile" />
+      <p class="label">Select your cookie file (txt or json)</p>
+
+      <input type="text" placeholder="!" id="prefixInput" />
+      <input type="text" placeholder="Admin Facebook ID" id="adminInput" />
+
+      <div class="buttons">
+        <button class="start">Start Bot</button>
+        <button class="stop">Stop Bot</button>
+      </div>
+    </div>
+
+    <div class="logs">
+      <h2>Bot Logs</h2>
+      <pre id="logOutput">[12:09:35] Control panel ready</pre>
+    </div>
+  </div>
+</body>
+</html>
